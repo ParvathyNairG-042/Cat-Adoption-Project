@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kitty World 🐾</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #fff0f5;
+        }
+
+        .navbar {
+            background-color: #ff69b4 !important;
+        }
+
+        .hero {
+            background: linear-gradient(to right, #ffb6c1, #ffc0cb);
+            padding: 120px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .card-img-top {
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .card {
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .btn-pink {
+            background-color: #ff69b4;
+            color: white;
+        }
+
+        .btn-pink:hover {
+            background-color: #ff1493;
+            color: white;
+        }
+
+        footer {
+            background-color: #343a40;
+            color: white;
+            padding: 30px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">🐱 Kitty World</a>
+        <div>
+            <a href="#home" class="nav-link d-inline text-white">Home</a>
+            <a href="#cats" class="nav-link d-inline text-white">Cats</a>
+            <a href="#contact" class="nav-link d-inline text-white">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <h1>Find Your Perfect Furry Friend 🐾</h1>
+    <p class="lead">Professional Cat Adoption Platform</p>
+    <a href="#cats" class="btn btn-light btn-lg">Explore Cats</a>
+</section>
+
+<!-- Cats Section -->
+<section id="cats" class="container mt-5">
+    <h2 class="text-center mb-5">Available Cats</h2>
+    <div class="row">
+
+        <div class="col-md-4">
+            <div class="card shadow">
+                <img src="https://static.wixstatic.com/media/74e7fb_98670080a06d47ab805760b9e0d96d36~mv2.jpg/v1/fill/w_276,h_288,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/74e7fb_98670080a06d47ab805760b9e0d96d36~mv2.jpg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Fluffy</h5>
+                    <a href="adopt.html" class="btn btn-pink">Adopt Me</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow">
+                <img src="https://mykitten.in/wp-content/uploads/2024/12/ezgif.com-resize-5-4.webp" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Milo</h5>
+                    <a href="adopt.html" class="btn btn-pink">Adopt Me</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow">
+                <img src="https://www.tagnimal.com/wp-content/uploads/2024/03/tagnimal-munchkin-kris2-433x516.jpg" class="card-img-top">
+                <div class="card-body text-center">
+                    <h5>Luna</h5>
+                    <a href="adopt.html" class="btn btn-pink">Adopt Me</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="container mt-5">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <form class="row g-3">
+        <div class="col-md-6">
+            <input type="text" class="form-control" placeholder="Your Name">
+        </div>
+        <div class="col-md-6">
+            <input type="email" class="form-control" placeholder="Your Email">
+        </div>
+        <div class="col-12">
+            <textarea class="form-control" rows="3" placeholder="Message"></textarea>
+        </div>
+        <div class="col-12 text-center">
+            <button class="btn btn-pink">Send Message</button>
+        </div>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer class="text-center">
+    <p>© 2026 Kitty World | Designed by Parvathy Nair 🐱💖</p>
+</footer>
+
+</body>
+</html>
